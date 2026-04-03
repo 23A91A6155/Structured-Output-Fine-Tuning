@@ -1,0 +1,21 @@
+filename,raw_output_first_50_chars,is_valid_json,has_all_required_keys,key_accuracy,value_accuracy,notes
+doc_01_invoice_usd,"{""vendor"": ""Redwood Analytics"", ""invoice_n",True,True,1.00,1.00,Clean output
+doc_02_invoice_eur,"{""vendor"": ""Schiller GmbH"", ""invoice_numb",True,True,1.00,1.00,Clean output
+doc_03_invoice_usd,"{""vendor"": ""QuickByte IT"", ""invoice_numbe",True,True,1.00,1.00,Clean output
+doc_04_invoice_gbp,"{""vendor"": ""Pemberton & Sons Ltd"", ""invo",True,True,1.00,1.00,Clean output
+doc_05_invoice_inr,"{""vendor"": ""Tata Digital Solutions"", ""inv",True,True,1.00,1.00,Clean output
+doc_06_invoice_usd,"{""vendor"": ""Cascade Creative Co."", ""inv",True,True,1.00,1.00,Clean output
+doc_07_invoice_usd,"{""vendor"": ""SunPeak Solar"", ""invoice_nu",True,True,1.00,1.00,Correctly used null for missing tax and due_date
+doc_08_po_usd,"{""buyer"": ""Northwind Traders"", ""supplier",True,True,1.00,1.00,Clean output
+doc_09_po_eur,"{""buyer"": ""Continental Manufacturing AG"",",True,True,1.00,1.00,Clean output
+doc_10_po_usd,"{""buyer"": ""Apex Corp"", ""supplier"": ""Fast",True,True,1.00,1.00,Clean output
+doc_11_invoice_jpy,"{""vendor"": ""Sakura Technologies Inc."", ""i",True,True,1.00,1.00,Clean output
+doc_12_invoice_usd,"{""vendor"": ""NovaDev Solutions"", ""invoice",True,True,1.00,1.00,Correctly used null for missing due_date
+doc_13_po_gbp,"{""buyer"": ""Manchester Retail Holdings"",",True,True,1.00,1.00,Clean output
+doc_14_invoice_usd,"{""vendor"": ""Greenfield Landscaping"", ""in",True,True,1.00,1.00,Dramatic improvement from baseline
+doc_15_po_inr,"{""buyer"": ""Reliance Digital"", ""supplier""",True,True,1.00,1.00,Clean output
+doc_16_invoice_cad,"{""vendor"": ""Montréal Design House"", ""inv",True,True,1.00,1.00,Clean output
+doc_17_po_usd,"{""buyer"": ""Harbor Logistics Corp"", ""supp",True,True,1.00,1.00,Correctly used null for missing delivery_date
+doc_18_invoice_usd,"{""vendor"": ""Whole Earth Catering"", ""inv",True,True,1.00,1.00,Clean output
+doc_19_po_usd,"{""buyer"": ""Warehouse Plus"", ""supplier"": """,True,True,1.00,1.00,Clean output
+doc_20_invoice_aud,"{""vendor"": ""Southern Cross Consulting"",",True,True,1.00,1.00,Clean output
